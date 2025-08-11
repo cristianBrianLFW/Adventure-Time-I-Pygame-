@@ -51,6 +51,7 @@ finn_parado = [ finn, finn ]
 
 indice_finn = 0
 
+
 finn = pygame.transform.scale ( finn, (9 * 5, 16 * 5 ) )
 
 rect_finn = finn.get_rect ( midbottom = ( 150, 550 ) )
