@@ -16,11 +16,11 @@ Para que seja possível sua visualização é preciso ter python e pygame.
 Após instalar o python, vá no seu terminal e digite: 
 
 ```
-pip install pygame
+pip3 install pygame
 ```
 Feito tudo isso, clone o repositório e para executar o programa:
 ```
-python Hora_de_Aventura.py
+python3 Hora_de_Aventura.py
 ```
 ## ✅ Pronto, Aventura vai começar ...
 ## | (• ◡•)| (❍ᴥ❍ʋ)

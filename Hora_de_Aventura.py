@@ -22,7 +22,7 @@ chão = pygame.image.load ( 'imagens_sprites/chao_01.png' ). convert ()
 
 chão = pygame.transform.scale ( chão, ( 400 * 2, 32 * 2 ) )
 
-ceu = pygame.image.load ( 'imagens_sprites/ceu_01.png '). convert ()
+ceu = pygame.image.load ( 'imagens_sprites/ceu_01.png'). convert ()
 
 ceu = pygame.transform.scale ( ceu, ( 96 * 14, 40 * 14 ) )
 
